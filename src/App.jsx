@@ -26,12 +26,14 @@ function App() {
       <Classcomp3/>
       <Array/> 
       <Greet/>*/}
-      <Funccomp1/>
+      {/* <Funccomp1/>
       <Funccomp2/>
       <Funccomp3/>
       <Funccomp4/>
       <Funccomp5/>
-      <Funccomp6/>
+      <Funccomp6/> */}
+
+      
     </>
   )
 }
